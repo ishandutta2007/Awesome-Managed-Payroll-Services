@@ -1,6 +1,13 @@
-# Awesome-Managed-Payroll-Services
+![Awesome Managed Payroll Services](assets/banner.svg)
 
-## Top Managed Payroll Services Ecosystem
+<p align="left">
+<a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+<a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
+# 💼 Awesome-Managed-Payroll-Services
+
+## 🌐 Top Managed Payroll Services Ecosystem
 
 
 
@@ -40,87 +47,103 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## SaaS/Hosted Platforms
+## 📊 Sector Overview & Market Dynamics
+
+The global managed payroll services and outsourcing market is estimated at **$12.4 billion to $35.3 billion** (2025–2026), growing at a steady **4.8%–8.4% CAGR** driven by cross-border hiring and complex statutory compliance. The sector exhibits a **dual structure**: **moderately concentrated at the enterprise/global tier** (led by giants like ADP, Paychex, BDO, and Alight), while **highly fragmented at the SMB and local level** across thousands of regional payroll bureaus and cloud entrants.
+
+## ☁️ SaaS/Hosted Platforms
+
+| Platform | Description & Best For | Pricing (Starting Tier) | Free Tier / Trial Limit | Company Size (Revenue) |
+| :## ⭐ Star History
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Managed-Payroll-Services&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Managed-Payroll-Services&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring this curated list! If you found it helpful, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing new platforms or updates
+- 📢 **Sharing** it with your network
+
+☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
+
+--- | :## ⭐ Star History
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Managed-Payroll-Services&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Managed-Payroll-Services&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring this curated list! If you found it helpful, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing new platforms or updates
+- 📢 **Sharing** it with your network
+
+☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
+
+--- | :## ⭐ Star History
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Managed-Payroll-Services&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Managed-Payroll-Services&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring this curated list! If you found it helpful, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing new platforms or updates
+- 📢 **Sharing** it with your network
+
+☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
+
+--- | :## ⭐ Star History
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Managed-Payroll-Services&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Managed-Payroll-Services&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring this curated list! If you found it helpful, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing new platforms or updates
+- 📢 **Sharing** it with your network
+
+☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
+
+--- | :## ⭐ Star History
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Managed-Payroll-Services&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Managed-Payroll-Services&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring this curated list! If you found it helpful, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing new platforms or updates
+- 📢 **Sharing** it with your network
+
+☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
+
+--- |
+| **[ADP Managed Payroll](https://www.adp.com/)** | **Full-service payroll outsourcing**—calculation, tax filing, payment distribution, record-keeping, and compliance monitoring (incl. India TDS, PF, ESI, PT, LWF, 24Q, PF ECR). **Best for**: businesses offloading payroll administration entirely while retaining approval control. | Starts ~$59/mo + $7/employee (Roll) or ~$79/mo + $4–$5/employee (RUN); Enterprise Managed Services quote-based (~$2,000+ setup). | No self-serve free trial; promotional offers up to 3–6 months free on select small business packages with contract. | $21.95B (FY 2026) |
+| **[BDO Managed Payroll](https://www.bdo.com/)** | **Payroll management and compliance services**—end-to-end payroll, Pan-India labour law compliance, compensation structuring, disbursement, and compliance health checks via BDO People Solutions. **Best for**: organizations wanting payroll & compliance from a global firm. | Enterprise quote-based (PEPM + setup/SOW; no public rate card). | 0-day trial (no free tier or self-serve trial; sales consultation & SOW required). | $12.0B (FY 2026 global) |
+| **[Grant Thornton Payroll](https://www.grantthornton.com/)** | **End-to-end payroll processing and compliance**—monthly processing, salary structure, statutory compliance (PF, ESI, PT, LWF, TDS), Form 24Q/16, and payroll helpdesk. **Best for**: organizations wanting strong statutory compliance support. | Enterprise quote-based (PEPM + setup/SOW; no public rate card). | 0-day trial (no free tier or self-serve trial; sales consultation & SOW required). | $9.4B (FY 2026 global) |
+| **[RSM Managed Payroll](https://rsm.us/)** | **Platform-agnostic HR and payroll managed services**—works on your existing technology; covers fully managed payroll, interim support, and payroll tax oversight. **Best for**: businesses wanting payroll expertise without forced software migration. | Enterprise quote-based (PEPM + setup/SOW; no public rate card). | 0-day trial (no free tier or self-serve trial; sales consultation & SOW required). | $7.7B (FY 2025 global) |
+| **[Paychex Managed Payroll](https://www.paychex.com/)** | **Managed payroll operating model**—day-to-day administration, workflow coordination, Taxpay®, garnishments, and analytics while client retains policy & final approval. **Best for**: organizations wanting dedicated operational support without surrendering control. | Starts ~$39–$65/mo + $5–$8/employee/mo (Paychex Flex entry-level); Enterprise Managed Services quote-based. | No self-serve free trial; promotional offers up to 3 months free payroll processing for new clients. | $6.51B (FY 2026) |
+| **[Alight Solutions](https://www.alight.com/)** | **Managed payroll services** across 188 countries & 25 languages (99.9% accuracy, 60M paychecks) plus global Payment Services. **Best for**: enterprises wanting flexible managed payroll with global payment & treasury services. | Enterprise quote-based (typically $1M+/yr for large enterprise deployments; no public rate card). | 0-day trial (no free tier or self-serve trial; custom scoping & demo via sales). | $2.3B (FY 2025) |
+| **[TMF Group](https://www.tmf-group.com/)** | **Global payroll and HR administration**—TMF Optix provides consolidated payroll & HR across 150 jurisdictions. **Best for**: multinationals needing local delivery capabilities and compliance expertise across complex jurisdictions. | Enterprise quote-based (PEPM + jurisdiction & integration setup fees; no public rate card). | 0-day trial (no free tier or self-serve trial; custom scoping & demo via sales). | €962.4M / ~$1.05B (FY 2025) |
+| **[Safeguard Global](https://www.safeguardglobal.com/)** | **Global payroll and EOR services** in nearly 190 countries; Global Pay (150+ countries) and Payroll 360. **Best for**: SMBs and mid-market companies wanting managed global payroll with a light operational lift. | Contractor management from $5–$10/contractor/mo; Global Payroll & EOR ~$499–$699/employee/mo. | 0-day trial (no free tier or self-serve trial; custom enterprise contract & demo). | ~$364.6M (est. annual) |
+| **[CloudPay](https://www.cloudpay.com/)** | **Global payroll and payments leader** supporting 140+ countries with CloudPay Navigator and MCP AI integration. **Best for**: multinational organizations wanting unified global payroll with real-time visibility. | Starts ~$20/employee/mo (modular/entry config); enterprise multi-country contracts quote-based. | 0-day trial (no free tier or self-serve trial; structured demo & ROI assessment via sales). | ~$125M–$300M (est. annual) |
+| **[Papaya Global](https://www.papayaglobal.com/)** | **Global workforce and payroll platform** covering 180+ countries & 130+ currencies with Banco same-day payments. **Best for**: companies wanting a unified platform for global payroll, EOR, and contractor management. | Contractor management ~$5/contractor/mo; Payroll Plus $29/employee/mo; COR $199/contractor/mo; EOR $499/employee/mo. | 0-day trial (no free tier or self-serve trial; custom demo & onboarding via sales). | ~$100M–$200M (est. annual; $3.7B valuation) |
 
 
 
-- **[ADP Managed Payroll](https://www.adp.com/)**  
+## 🛠️ Open-Source GitHub Projects
 
-  **Full-service payroll outsourcing**—ADP takes over calculation, tax filing, payment distribution, record-keeping, and compliance monitoring . Handles statutory deductions including TDS, PF, ESI, PT, and LWF in India, with quarterly returns (24Q) and PF ECR filings . **Best for**: businesses wanting to offload payroll administration entirely while retaining approval control.
+- **[Frappe HR (`frappe/hrms`)](https://github.com/frappe/hrms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+  Open-source HR and payroll platform (GPL-3.0) with native payroll, salary structures, income tax slabs, and ERPNext accounting integration. **Best for**: organizations in the Frappe/ERPNext ecosystem wanting payroll calculation with accounting integration—**not a managed service**.
 
+- **[Horilla HRMS (`horilla-opensource/horilla`)](https://github.com/horilla-opensource/horilla)** [![GitHub stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
+  Open-source HRMS (LGPL-2.1) with v2 payroll engine, tax packs for India, US, and UK, batch runs, and automatic payslips. **Best for**: SMBs wanting payroll calculation with country tax packs—**not a managed service**.
 
+- **[OrangeHRM (`orangehrm/orangehrm`)](https://github.com/orangehrm/orangehrm)** [![GitHub stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
+  Popular open-source HR management system (GPL-2.0) covering employee lifecycle, leave, time tracking, and extensible payroll/compensation modules. **Best for**: SMBs needing a mature self-hosted HRIS foundation.
 
-- **[Paychex Managed Payroll](https://www.paychex.com/)**  
+- **[IceHrm (`gamonoid/icehrm`)](https://github.com/gamonoid/icehrm)** [![GitHub stars](https://img.shields.io/github/stars/gamonoid/icehrm?style=social&color=white)](https://github.com/gamonoid/icehrm/stargazers)  
+  Open-source HR management system (GPL-3.0) with employee records, attendance, leave, and payroll processing support. **Best for**: small-to-medium teams seeking a lightweight self-hosted HR & payroll tool.
 
-  **Managed payroll as a payroll operating model**—dedicated expertise and documented processes replace internal coordination. Activities managed include day-to-day payroll administration, workflow coordination, reporting support, and routine employee maintenance, while the client retains business decisions, policy direction, and final payroll approval . **Paychex Flex** packages include tax administration (Taxpay®), garnishment payment services, and analytics . **Best for**: organizations wanting dedicated operational support without surrendering payroll control.
-
-
-
-- **[CloudPay](https://www.cloudpay.com/)**  
-
-  **Global payroll and payments leader**—named a Leader in NelsonHall's 2026 Payroll Services NEAT evaluation for the ninth consecutive year, in both Overall and Multi-Country Capability categories . Supports **140+ countries** with a unified cloud platform combining advanced technology and local expertise . **CloudPay Navigator** brings payroll and payments into one real-time dashboard, predicted to reduce time spent in platform by up to 40% . **MCP programme** enables secure connection of payroll data with AI tools . **Best for**: multinational organizations wanting unified global payroll with real-time visibility and AI-ready data access.
-
-
-
-- **[Safeguard Global](https://www.safeguardglobal.com/)**  
-
-  **Global payroll and Employer of Record (EOR) services**—supports organizations in **nearly 190 countries** . **Global Pay** is a fully managed SMB payroll solution covering **150+ countries** through one interface, with local compliance built in and expert back-end handling of calculations, tax withholdings, and filings . **Payroll 360** provides harmonized global data and HRMS integration . **Best for**: SMBs and mid-market companies wanting managed global payroll with a light operational lift.
-
-
-
-- **[Papaya Global](https://www.papayaglobal.com/)**  
-
-  **Global workforce and payroll platform** covering **180+ countries** and **130+ currencies** . **Payroll Plus** at **$29 per employee/month** includes fully managed global payroll, standardized G2N reports, automated statutory payments, and in-country experts . **EOR** from **$499/employee/month**; **Contractor of Record** from **$199/contractor/month** . **Banco** enables same-day real-time payments . **Best for**: companies wanting a unified platform for global payroll, EOR, and contractor management.
-
-
-
-- **[Alight Solutions](https://www.alight.com/)**  
-
-  **Managed payroll services** leveraging expertise in **188 countries** and **25 languages**, with **99.9% average payroll accuracy** and **60M paychecks delivered** . **Managed Payroll Services** combines deep payroll expertise, decades of experience, and innovative technology—flexible enough to augment your team or take ownership of payroll operations . **Payment Services** streamlines global bank transaction management, with one customer reducing payment charges by **50%** and cutting payment timelines by **80%** . **Best for**: enterprises wanting flexible managed payroll with global payment and treasury services.
-
-
-
-- **[BDO Managed Payroll](https://www.bdo.com/)**  
-
-  **Payroll management and compliance services**—end-to-end payroll management, Pan-India labour law compliance, compensation structuring, disbursement services, and compliance health checks . **BDO People Solutions** combines local expertise with multidisciplinary support across HR, payroll, tax, and mobility for global workforces . **Best for**: organizations wanting payroll and compliance services from a global professional services firm.
-
-
-
-- **[RSM Managed Payroll](https://rsm.us/)**  
-
-  **Platform-agnostic HR and payroll managed services**—unlike most consulting firms or PEOs, RSM works on your existing technology or helps you select a platform . Services range from fully managed payroll to interim payroll support, payroll tax oversight, and payroll project support . **Best for**: businesses wanting payroll expertise without being forced onto a specific software platform.
-
-
-
-- **[TMF Group](https://www.tmf-group.com/)**  
-
-  **Global payroll and HR administration**—named a Leader in Everest Group's Multi-country Payroll PEAK Matrix® Assessment 2026 for the ninth consecutive year . **TMF Optix** provides a consolidated view of payroll and HR operations across **150 jurisdictions** . **13,000 colleagues** in **125+ offices** across **87 jurisdictions** . **Best for**: multinationals needing local delivery capabilities and compliance expertise across complex jurisdictions.
-
-
-
-- **[Grant Thornton Payroll](https://www.grantthornton.com/)**  
-
-  **End-to-end payroll processing and compliance**—monthly payroll processing, salary structure configuration, statutory compliance (PF, ESI, PT, LWF, TDS), TDS calculations and Form 24Q filing, payslip and Form 16 generation, and payroll helpdesk . **20+ years of expertise** with **60+ specialist professionals** . **Best for**: organizations wanting payroll processing with strong statutory compliance support.
-
-
-
-## Open-Source GitHub Projects
-
-
-
-- **[JantaHR](https://github.com/devag7/jantahr)**  
-
-  **Open-source HR and payroll for India** (AGPL-3.0)—for companies of approximately **10–200 people** . **What it calculates**: PF on the ₹25,000 wage ceiling, ESI coverage, professional tax by state (including half-yearly states), labour welfare fund, TDS under the Income-tax Act 2025 in both regimes, labour-code wages under the 50% rule, bonus, gratuity, and final settlement . **What it prepares**: EPF ECR, ESI contribution file, professional tax report, salary register, yearly tax statement per employee, and quarterly TDS extract—with a compliance calendar marking each deadline filed with its challan number . **What it does NOT do**: file returns with EPFO, ESIC, or the income-tax portal, or remit payments—you upload and pay on government portals . **Privacy**: DPDP Act 2023 consent ledger, data export/correction/erasure requests, breach register, and field-level encryption for PAN, Aadhaar, and bank numbers . **Best for**: Indian SMBs wanting a self-hosted payroll *calculation* engine with filing artifacts—accepting that filing and remittance are manual.
-
-
-
-### Additional Strong Open-Source Options
-
-
-
-- **Frappe HR** — Open-source HR and payroll platform (GPL-3.0) with native payroll, salary structures, income tax slabs, and ERPNext accounting integration. **Best for**: organizations in the Frappe/ERPNext ecosystem wanting payroll calculation with accounting integration—**not a managed service**.
-
-- **Horilla HRMS** — Open-source HRMS (LGPL-2.1) with v2 payroll engine, tax packs for India, US, and UK, batch runs, and automatic payslips. **Best for**: SMBs wanting payroll calculation with country tax packs—**not a managed service**.
+- **[JantaHR (`devag7/jantahr`)](https://github.com/devag7/jantahr)** [![GitHub stars](https://img.shields.io/github/stars/devag7/jantahr?style=social&color=white)](https://github.com/devag7/jantahr/stargazers)  
+  **Open-source HR and payroll for India** (AGPL-3.0)—for companies of approximately **10–200 people**. Calculates PF (₹25,000 wage ceiling), ESI, professional tax, LWF, TDS, bonus, gratuity, and final settlement, and prepares EPF ECR, ESI, and quarterly TDS extracts—while leaving portal filing and remittance to the user. **Best for**: Indian SMBs wanting a self-hosted payroll *calculation* engine.
 
 
 
@@ -161,6 +184,18 @@ Star the repo if you find it useful!
 - **Pricing varies significantly**: Papaya Global Payroll Plus at **$29/employee/month**, EOR at **$499/employee/month** . CloudPay offers fixed-scope, fixed-fee packages for midsize companies . ADP, Paychex, Alight, BDO, RSM, TMF Group, and Grant Thornton are **quote-based**—request itemized breakdowns including base fees, per-employee charges, filing fees, and contract terms.
 
 
+
+## ⭐ Star History
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Managed-Payroll-Services&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Managed-Payroll-Services&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring this curated list! If you found it helpful, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing new platforms or updates
+- 📢 **Sharing** it with your network
+
+☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
 
 ---
 
