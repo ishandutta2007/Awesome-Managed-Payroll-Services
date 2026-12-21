@@ -130,19 +130,19 @@ Thank you for exploring this curated list! If you found it helpful, please consi
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Frappe HR (`frappe/hrms`)](https://github.com/frappe/hrms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+- **[Frappe HR (`frappe/hrms`)](https://github.com/frappe/hrms)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
   Open-source HR and payroll platform (GPL-3.0) with native payroll, salary structures, income tax slabs, and ERPNext accounting integration. **Best for**: organizations in the Frappe/ERPNext ecosystem wanting payroll calculation with accounting integration—**not a managed service**.
 
-- **[Horilla HRMS (`horilla-opensource/horilla`)](https://github.com/horilla-opensource/horilla)** [![GitHub stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
+- **[Horilla HRMS (`horilla-opensource/horilla`)](https://github.com/horilla-opensource/horilla)** [![GitHub_Stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
   Open-source HRMS (LGPL-2.1) with v2 payroll engine, tax packs for India, US, and UK, batch runs, and automatic payslips. **Best for**: SMBs wanting payroll calculation with country tax packs—**not a managed service**.
 
-- **[OrangeHRM (`orangehrm/orangehrm`)](https://github.com/orangehrm/orangehrm)** [![GitHub stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
+- **[OrangeHRM (`orangehrm/orangehrm`)](https://github.com/orangehrm/orangehrm)** [![GitHub_Stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
   Popular open-source HR management system (GPL-2.0) covering employee lifecycle, leave, time tracking, and extensible payroll/compensation modules. **Best for**: SMBs needing a mature self-hosted HRIS foundation.
 
-- **[IceHrm (`gamonoid/icehrm`)](https://github.com/gamonoid/icehrm)** [![GitHub stars](https://img.shields.io/github/stars/gamonoid/icehrm?style=social&color=white)](https://github.com/gamonoid/icehrm/stargazers)  
+- **[IceHrm (`gamonoid/icehrm`)](https://github.com/gamonoid/icehrm)** [![GitHub_Stars](https://img.shields.io/github/stars/gamonoid/icehrm?style=social&color=white)](https://github.com/gamonoid/icehrm/stargazers)  
   Open-source HR management system (GPL-3.0) with employee records, attendance, leave, and payroll processing support. **Best for**: small-to-medium teams seeking a lightweight self-hosted HR & payroll tool.
 
-- **[JantaHR (`devag7/jantahr`)](https://github.com/devag7/jantahr)** [![GitHub stars](https://img.shields.io/github/stars/devag7/jantahr?style=social&color=white)](https://github.com/devag7/jantahr/stargazers)  
+- **[JantaHR (`devag7/jantahr`)](https://github.com/devag7/jantahr)** [![GitHub_Stars](https://img.shields.io/github/stars/devag7/jantahr?style=social&color=white)](https://github.com/devag7/jantahr/stargazers)  
   **Open-source HR and payroll for India** (AGPL-3.0)—for companies of approximately **10–200 people**. Calculates PF (₹25,000 wage ceiling), ESI, professional tax, LWF, TDS, bonus, gratuity, and final settlement, and prepares EPF ECR, ESI, and quarterly TDS extracts—while leaving portal filing and remittance to the user. **Best for**: Indian SMBs wanting a self-hosted payroll *calculation* engine.
 
 
